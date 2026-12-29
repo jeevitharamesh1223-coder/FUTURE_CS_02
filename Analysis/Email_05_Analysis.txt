@@ -1,0 +1,30 @@
+# Email 05 – Email Safety Analysis Report
+
+## 1. Email Information
+- Email Name: Normal College Announcement
+- Sender: academic.office@college.example
+- Subject: Semester 4 – Class Schedule Announcement
+- Email Type: Simulated Legitimate Email
+
+## 2. Safety Indicators
+
+1. Clear subject: The subject explains the purpose of the email.
+2. Professional language: Uses formal communication.
+3. No urgency: Does not pressure the recipient.
+4. No suspicious links: Does not include unknown website links.
+5. No sensitive information request: Does not request passwords, OTPs or banking details.
+
+## 3. Risk Assessment
+- Risk Level: Low (based on the sample content)
+- Classification: SAFE (provisional)
+
+## 4. Recommended Prevention
+
+1. Verify the sender's email address.
+2. Check important announcements through official college channels.
+3. Avoid opening unexpected attachments.
+4. Report any suspicious changes in communication.
+
+## 5. Conclusion
+
+This simulated email demonstrates a normal academic announcement. It does not contain obvious phishing indicators. However, sender authenticity should always be verified before trusting a real email.
