@@ -1,0 +1,31 @@
+# Email 02 – Phishing Analysis Report
+
+## 1. Email Information
+- Email Name: Fake Job Offer
+- Sender: careers@google-recruitment.example
+- Subject: Congratulations! You Have Been Selected for a Job!
+- Email Type: Simulated Phishing Email
+
+## 2. Identified Phishing Indicators
+
+1. Brand impersonation: The sender pretends to represent Google.
+2. Unrealistic job offer: Claims selection without an interview.
+3. Payment request: Demands a registration fee to secure employment.
+4. Suspicious link: Directs the applicant to an unverified registration page.
+5. Urgency: Pressures the applicant to complete registration immediately.
+
+## 3. Risk Assessment
+- Risk Level: High
+- Classification: PHISHING
+
+## 4. Recommended Prevention
+
+1. Verify job offers through official company career websites.
+2. Never pay money to secure an employment opportunity.
+3. Check the sender's email domain.
+4. Avoid clicking unverified links.
+5. Report suspicious recruitment emails.
+
+## 5. Conclusion
+
+This simulated email demonstrates job offer phishing. Attackers may exploit job seekers by offering unrealistic employment opportunities and requesting money or personal information.
