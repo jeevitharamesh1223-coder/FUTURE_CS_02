@@ -1,0 +1,53 @@
+# Phishing Email Classification Report
+
+## 1. Objective
+To classify five simulated email samples based on their phishing indicators and security risks.
+
+## 2. Email Classification
+
+| Email ID | Email Type | Classification | Risk |
+|---|---|---|---|
+| Email 01 | Fake Bank Alert | Phishing | High |
+| Email 02 | Fake Job Offer | Phishing | High |
+| Email 03 | Fake Prize Notification | Phishing | High |
+| Email 04 | Fake Login Alert | Phishing | High |
+| Email 05 | College Announcement | Safe (Provisional) | Low |
+
+## 3. Classification Reasons
+
+**Email 01 – Fake Bank Alert**
+- Suspicious sender domain.
+- Urgent account suspension warning.
+- Unverified verification link.
+
+**Email 02 – Fake Job Offer**
+- Unrealistic job selection.
+- Registration fee request.
+- Suspicious registration link.
+
+**Email 03 – Fake Prize Notification**
+- Unexpected prize notification.
+- Requests personal and financial details.
+- Creates urgency.
+
+**Email 04 – Fake Login Alert**
+- Lookalike domain.
+- Account security impersonation.
+- Suspicious verification link.
+
+**Email 05 – College Announcement**
+- Professional communication.
+- No suspicious links.
+- No sensitive information request.
+- Classification is provisional because sender authenticity is not verified.
+
+## 4. Summary
+
+- Total emails analyzed: 5
+- Phishing examples: 4
+- Safe examples: 1
+- Classification method: Manual indicator-based analysis.
+
+## 5. Conclusion
+
+The analysis demonstrates how phishing emails use impersonation, suspicious links, urgency and deceptive offers to manipulate recipients. Careful examination of email content and sender details can help reduce phishing risks.
