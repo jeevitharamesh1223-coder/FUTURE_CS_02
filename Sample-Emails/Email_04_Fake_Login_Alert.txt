@@ -1,0 +1,25 @@
+# Email Sample 04 – Fake Account Login Alert
+
+**From:** security-alert@micros0ft-account.example
+
+**To:** user@example.com
+
+**Subject:** Unusual Login Detected – Secure Your Account Now!
+
+**Email Body:**
+
+Dear User,
+
+We detected an unusual login attempt from an unknown device.
+
+For your account security, we have temporarily restricted some account features.
+
+To restore access, verify your account immediately using the link below:
+
+http://micros0ft-account.example/security
+
+If you do not complete verification, your account may remain restricted.
+
+Thank you,
+
+Account Security Team
