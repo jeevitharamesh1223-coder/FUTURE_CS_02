@@ -1,0 +1,31 @@
+# Email 04 – Phishing Analysis Report
+
+## 1. Email Information
+- Email Name: Fake Account Login Alert
+- Sender: security-alert@micros0ft-account.example
+- Subject: Unusual Login Detected – Secure Your Account Now!
+- Email Type: Simulated Phishing Email
+
+## 2. Identified Phishing Indicators
+
+1. Brand impersonation: Pretends to represent Microsoft.
+2. Lookalike domain: Uses a misleading spelling of the Microsoft name.
+3. Urgency: Pressures the recipient to act immediately.
+4. Suspicious link: Directs the recipient to an unverified verification page.
+5. Account threat: Warns about restricted account access.
+
+## 3. Risk Assessment
+- Risk Level: High
+- Classification: PHISHING
+
+## 4. Recommended Prevention
+
+1. Never click unexpected account security links.
+2. Check the sender's complete email address.
+3. Visit the official website directly to check account alerts.
+4. Enable multi-factor authentication.
+5. Report suspicious security notifications.
+
+## 5. Conclusion
+
+This simulated email demonstrates account security phishing. Attackers impersonate trusted technology companies to steal login credentials and personal information.
