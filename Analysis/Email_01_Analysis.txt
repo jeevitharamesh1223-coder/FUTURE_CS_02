@@ -1,0 +1,47 @@
+# Email 01 – Phishing Analysis Report
+
+## 1. Email Information
+- Email Name: Fake Bank Alert
+- Sender: security@hdfc-bank-alert.example
+- Subject: URGENT! Your Bank Account Will Be Blocked
+- Email Type: Simulated Phishing Email
+
+## 2. Identified Phishing Indicators
+
+**Indicator 1 – Suspicious Sender Domain**
+
+The sender uses a bank-like domain that has not been verified as an official bank domain.
+
+**Indicator 2 – Urgent Language**
+
+The email uses words such as "URGENT" and threatens account suspension to pressure the recipient.
+
+**Indicator 3 – Suspicious Link**
+
+The email asks the recipient to visit an unverified verification link.
+
+**Indicator 4 – Account Threat**
+
+The message claims that the bank account will be blocked unless the recipient takes immediate action.
+
+**Indicator 5 – Possible Impersonation**
+
+The sender pretends to represent a bank security team.
+
+## 3. Risk Assessment
+
+- Risk Level: High
+- Classification: PHISHING
+- Reason: The email uses impersonation, urgency and an unverified link to encourage unsafe action.
+
+## 4. Recommended Prevention
+
+1. Never click suspicious email links.
+2. Verify the sender's official domain.
+3. Never share banking passwords or OTPs through email links.
+4. Contact the bank through its official website or app.
+5. Report suspicious emails to the appropriate security team.
+
+## 5. Conclusion
+
+This simulated email demonstrates common phishing techniques. Users should verify unexpected banking messages independently before taking action.
