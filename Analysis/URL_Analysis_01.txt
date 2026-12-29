@@ -1,0 +1,23 @@
+# VirusTotal URL Analysis – Practical 01
+
+## 1. Objective
+To examine a website URL using VirusTotal and understand its security detection results.
+
+## 2. URL Details
+- URL: https://example.com/
+- Tool: VirusTotal
+- HTTP Status: 200
+- Content Type: text/html
+
+## 3. Scan Results
+- Security Vendors: 93
+- Malicious Detections: 0
+- Overall Result: No malicious detections reported.
+
+## 4. Analysis
+The scanned URL received zero malicious detections from 93 security vendors.
+
+The HTTP status code 200 indicates that the server responded successfully.
+
+## 5. Conclusion
+The scan did not identify malicious activity associated with the tested URL. However, zero detections do not guarantee that a website is completely safe.
