@@ -1,0 +1,37 @@
+# Email Header Analysis – Practical 01
+
+## 1. Email Details
+- Sender: Future Interns
+- Subject: Internship Selection Confirmation – Cyber Security
+- Tool: Gmail Show Original
+
+## 2. Authentication Results
+
+**SPF: PASS**
+The sending server passed SPF authentication for the envelope sender domain.
+
+**DKIM: Not Reported**
+No DKIM authentication result was found in the inspected authentication-results headers.
+
+**DMARC: FAIL**
+The email failed DMARC authentication/alignment.
+
+## 3. Security Observations
+- SPF authentication passed.
+- DKIM authentication could not be confirmed.
+- DMARC authentication failed.
+- Further investigation is required to establish sender authenticity.
+
+## 4. Preliminary Risk Assessment
+- Status: Requires investigation.
+- Classification: Undetermined.
+- Reason: Authentication results alone cannot establish whether the email is legitimate or malicious.
+
+## 5. Recommendations
+1. Verify the sender through official contact details.
+2. Check the domain's SPF, DKIM and DMARC configuration.
+3. Avoid sharing sensitive information until verified.
+4. Investigate unexpected attachments and links.
+
+## 6. Conclusion
+The inspected email header shows an SPF pass and DMARC failure, while a DKIM authentication result was not found. This demonstrates why multiple email authentication checks are important in phishing detection.
