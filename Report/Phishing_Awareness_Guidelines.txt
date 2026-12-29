@@ -1,0 +1,58 @@
+# PHISHING AWARENESS & PREVENTION GUIDELINES
+
+## 1. Introduction
+
+Phishing is a cyberattack in which attackers use fake emails, messages or websites to trick people into revealing confidential information such as passwords, banking details and OTPs.
+
+## 2. Common Signs of Phishing
+
+1. Unknown or suspicious sender addresses.
+2. Urgent messages demanding immediate action.
+3. Unexpected attachments.
+4. Suspicious website links.
+5. Requests for passwords, OTPs or financial information.
+6. Unrealistic job offers, prizes or rewards.
+7. Spelling mistakes and unusual language.
+
+## 3. Types of Phishing Attacks
+
+**Email Phishing:** Fake emails designed to steal sensitive information.
+
+**Spear Phishing:** Targeted phishing attacks against specific individuals or organizations.
+
+**Whaling:** Phishing attacks targeting senior executives or important individuals.
+
+**Smishing:** Phishing through SMS messages.
+
+**Vishing:** Phishing through voice calls.
+
+## 4. Prevention Guidelines for Users
+
+1. Verify the sender before trusting an email.
+2. Avoid clicking unknown links.
+3. Never share passwords or OTPs.
+4. Use multi-factor authentication.
+5. Keep devices and software updated.
+6. Avoid downloading unexpected attachments.
+7. Report suspicious emails to the IT or security team.
+
+## 5. Prevention Guidelines for Organizations
+
+1. Conduct regular employee security awareness training.
+2. Implement email filtering and anti-phishing solutions.
+3. Configure SPF, DKIM and DMARC.
+4. Establish procedures for reporting suspicious emails.
+5. Monitor suspicious login activity.
+6. Provide incident response procedures.
+
+## 6. What to Do If You Receive a Phishing Email
+
+1. Do not click links or download attachments.
+2. Do not reply with personal information.
+3. Report the email to the security team.
+4. Delete or quarantine the email according to organizational policy.
+5. If credentials were entered, change the password through the official website and contact the security team immediately.
+
+## 7. Conclusion
+
+Phishing awareness is an important part of cybersecurity. Recognizing suspicious emails, verifying senders and following security practices can help individuals and organizations protect sensitive information.
