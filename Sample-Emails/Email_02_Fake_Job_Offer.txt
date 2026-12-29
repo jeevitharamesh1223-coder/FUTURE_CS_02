@@ -1,0 +1,29 @@
+# Email Sample 02 – Fake Job Offer
+
+**From:** careers@google-recruitment.example
+
+**To:** applicant@example.com
+
+**Subject:** Congratulations! You Have Been Selected for a Job!
+
+**Email Body:**
+
+Dear Applicant,
+
+Congratulations!
+
+You have been shortlisted for an exciting work-from-home opportunity at Google.
+
+Your profile has been selected without an interview.
+
+To confirm your job offer, complete the registration process using the link below:
+
+http://google-recruitment.example/register
+
+You must pay a registration fee to secure your position.
+
+Complete the process immediately to avoid losing this opportunity.
+
+Regards,
+
+Google Recruitment Team
