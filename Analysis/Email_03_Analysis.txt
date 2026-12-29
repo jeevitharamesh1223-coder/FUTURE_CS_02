@@ -1,0 +1,31 @@
+# Email 03 – Phishing Analysis Report
+
+## 1. Email Information
+- Email Name: Fake Prize Notification
+- Sender: winner@international-prize.example
+- Subject: Congratulations! You Have Won ₹25,00,000!
+- Email Type: Simulated Phishing Email
+
+## 2. Identified Phishing Indicators
+
+1. Unexpected prize: Claims the recipient won a lottery without participation.
+2. Personal information request: Requests bank and identity details.
+3. Suspicious domain: Uses an unverified prize-related domain.
+4. Urgency: Creates pressure to claim the prize immediately.
+5. Fake reward: Uses a large cash prize to attract the recipient.
+
+## 3. Risk Assessment
+- Risk Level: High
+- Classification: PHISHING
+
+## 4. Recommended Prevention
+
+1. Do not trust unexpected lottery or prize notifications.
+2. Never share banking information through unknown email links.
+3. Verify the organization independently.
+4. Avoid responding to suspicious prize messages.
+5. Report suspected phishing emails.
+
+## 5. Conclusion
+
+This simulated email demonstrates prize-based phishing. Attackers use attractive rewards to trick people into revealing personal and financial information.
