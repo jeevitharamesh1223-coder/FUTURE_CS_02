@@ -1,0 +1,31 @@
+# Lookalike Domain Analysis
+
+## 1. Objective
+To identify suspicious domain patterns commonly used in phishing attacks.
+
+## 2. Domain Comparison
+
+| Brand | Legitimate Domain | Simulated Lookalike |
+|---|---|---|
+| Microsoft | microsoft.com | micros0ft.example |
+| Google | google.com | g00gle.example |
+| Amazon | amazon.com | amaz0n.example |
+| PayPal | paypal.com | paypa1.example |
+
+## 3. Identified Techniques
+
+1. Character substitution: Replacing letters with similar-looking numbers.
+2. Brand impersonation: Using names resembling trusted organizations.
+3. Misleading domain names: Adding extra words to confuse users.
+4. Social engineering: Making fake websites appear trustworthy.
+
+## 4. Security Recommendations
+
+1. Carefully inspect the complete domain name.
+2. Visit official websites using trusted bookmarks.
+3. Avoid clicking unexpected email links.
+4. Never enter passwords on unverified websites.
+5. Report suspicious domains to the security team.
+
+## 5. Conclusion
+Lookalike domains are commonly used in phishing attacks to impersonate trusted organizations. Users should verify domain names before sharing sensitive information.
