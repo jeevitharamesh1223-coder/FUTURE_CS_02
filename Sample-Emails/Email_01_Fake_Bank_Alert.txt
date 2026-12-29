@@ -1,0 +1,24 @@
+**Email Sample 01 – Fake Bank Alert**
+
+**From:** security@hdfc-bank-alert.example
+
+**To:** customer@example.com
+
+**Subject:** URGENT! Your Bank Account Will Be Blocked
+
+**Email Body:**
+
+Dear Customer,
+
+We have detected unusual activity in your bank account.
+
+Your account will be temporarily blocked unless you verify your details immediately.
+
+Click the link below to verify your account:
+
+http://hdfc-bank-alert.example/verify
+
+Failure to complete verification may result in account suspension.
+
+Thank you,
+Bank Security Team
