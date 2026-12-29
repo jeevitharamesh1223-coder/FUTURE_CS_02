@@ -1,0 +1,29 @@
+# Email Sample 03 – Fake Prize Notification
+
+**From:** winner@international-prize.example
+
+**To:** customer@example.com
+
+**Subject:** Congratulations! You Have Won ₹25,00,000!
+
+**Email Body:**
+
+Dear Lucky Winner,
+
+Congratulations!
+
+Your email address has been randomly selected as the winner of our international lucky draw.
+
+You have won a cash prize of ₹25,00,000.
+
+To claim your prize, provide your full name, mobile number, bank account details and identity information.
+
+Click the link below to complete your prize verification:
+
+http://international-prize.example/claim
+
+You must complete the process immediately to avoid losing your prize.
+
+Regards,
+
+International Prize Distribution Team
