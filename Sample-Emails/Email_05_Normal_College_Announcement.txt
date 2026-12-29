@@ -1,0 +1,23 @@
+# Email Sample 05 – College Announcement
+
+**From:** academic.office@college.example
+
+**To:** student@example.com
+
+**Subject:** Semester 4 – Class Schedule Announcement
+
+**Email Body:**
+
+Dear Students,
+
+This is to inform you that Semester 4 classes will commence from the announced academic reopening date.
+
+Students are requested to check the official college notice board for the detailed timetable.
+
+For any clarification, please contact the academic office through the official college communication channels.
+
+Thank you.
+
+Regards,
+
+Academic Office
